@@ -4,7 +4,7 @@
 
 ### Desarrollador Web | Especialista en Frontend & WordPress
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/jeisonmr/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeisonmr/)
 [![Portafolio](https://img.shields.io/badge/Portafolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jeisonmzr.netlify.app/)
 
 </div>
